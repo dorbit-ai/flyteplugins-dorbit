@@ -1,0 +1,17 @@
+The ML example image includes these third-party assets.
+
+all-MiniLM-L6-v2, sentence-transformers, and resnet-tiny-beans, fxmarty.
+Model weights and supporting files are distributed under the Apache License 2.0.
+See apache-2.0.txt and the original model cards.
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+https://huggingface.co/fxmarty/resnet-tiny-beans
+
+Six unmodified test photographs from the Beans dataset. Credit to Makerere AI Lab.
+The dataset's MIT license is included in beans.txt.
+https://github.com/AI-Lab-Makerere/ibean
+
+Original MNIST training and test image archives, Yann LeCun and Corinna Cortes,
+derived from NIST datasets. The archives are unmodified and available under
+Creative Commons Attribution-ShareAlike 3.0.
+https://creativecommons.org/licenses/by-sa/3.0/
+https://keras.io/api/datasets/mnist/

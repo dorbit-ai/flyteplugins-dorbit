@@ -1,0 +1,13 @@
+# Example for a trusted local Flyte cluster. Merge these routes with your existing
+# configuration. Use your cluster's service address and transport security settings.
+plugins:
+  connector-service:
+    defaultConnector:
+      endpoint: dns:///dorbit-connector.flyte.svc.cluster.local:8000
+      insecure: true
+    supportedTaskTypes:
+      - dorbit-function
+tasks:
+  task-plugins:
+    default-for-task-types:
+      dorbit-function: connector-service
